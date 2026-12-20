@@ -1,5 +1,6 @@
 # 🐸 Lily Pad
 <img width="1062" height="862" alt="image" src="https://github.com/user-attachments/assets/89e4581a-e309-41b6-a7b5-03a3e62829d8" />
+
 ## 🌱 About
 
 Lily Pad is a desktop sticky notes application made especially for my girlfriend. this project was created to give her a cute little space on her desktop to write down reminders, organize thoughts, and keep track of little things throughout her day.
