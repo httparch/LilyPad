@@ -37,7 +37,7 @@ Make sure you have the following installed:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/lily-pad.git
+   git clone [https://github.com/YOUR-USERNAME/lily-pad.git](https://github.com/httparch/LilyPad.git)
    ```
 
 2. Navigate to the project directory:
