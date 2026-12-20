@@ -9,7 +9,6 @@ It's a small personal project made to bring a little joy to her everyday routine
 
 ## ✨ Features
 
-- 🐸 **Cute Frog-Themed UI** – A playful interface inspired by frogs and ponds.
 - 📝 **Create Sticky Notes** – Quickly create individual sticky notes.
 - 💾 **Persistent Notes** – Save your notes so they remain available after restarting the app.
 - 🪟 **Floating Note Windows** – Keep your sticky notes visible while working on other things.
