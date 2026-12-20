@@ -43,7 +43,7 @@ Make sure you have the following installed:
 2. Navigate to the project directory:
 
    ```bash
-   cd lily-pad
+   cd LilyPpad
    ```
 
 3. Install dependencies:
