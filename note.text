@@ -1,0 +1,4 @@
+npm install --save-dev electron-packager - run this to export the app as executable
+npx electron-packager . - 
+
+guide: https://www.youtube.com/watch?v=uf0dgBGfe9o

@@ -1,0 +1,471 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f5f7;
+}
+/*
+.manager {
+  padding: 40px;
+}*/
+
+#desc{
+  padding-left: 15px;
+  color: #3e5633;
+}
+
+#title2{
+  padding-left: 10px;
+}
+
+#head-title{
+  padding-left: 50px;
+  color: #4d5d46;
+}
+
+.manager {
+  height: 100vh;
+  width: 100%;
+
+  background-image: url("../assets/main-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.manager h1 {
+  font-size: 30px;
+}
+
+.manager button {
+  padding: 12px 20px;
+  background: #292929;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Custom Lily Pad Title Bar */
+.custom-titlebar {
+  height: 38px;
+  width: 100%;
+  margin: 0;
+  padding: 0 0 0 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #C5DDB5;
+  color: #405B47;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  -webkit-app-region: drag;
+  user-select: none;
+}
+
+.titlebar-controls {
+  display: flex;
+  height: 100%;
+  -webkit-app-region: no-drag;
+}
+
+.titlebar-controls button {
+  width: 42px;
+  height: 100%;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  color: #405B47;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.titlebar-controls button:hover {
+  background-color: #A9C797;
+}
+
+.titlebar-controls #close-window:hover {
+  background-color: #E88D8D;
+  color: white;
+}
+/* end */
+
+
+
+.sticky-note {
+  height: 100vh;
+  width: 100%;
+  padding: 14px;
+  background-image: url("../assets/sticky-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+}
+
+.note-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 30px;
+  font-size: 11px;
+  font-weight: bold;
+  color: #405B47;
+  -webkit-app-region: drag;
+}
+
+.note-header button {
+  -webkit-app-region: no-drag;
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.note-content {
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 450;
+  flex: 1;
+  margin-top: 12px;
+  outline: none;
+  color: #405B47;
+  font-size: 15px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  
+}
+
+.note-content:empty::before {
+  content: attr(data-placeholder);
+  color: #b3a46d;
+}
+/*
+#add-note{
+    width: 100px;
+    height: 100px;
+
+    background-image: url('../assets/frog.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: none;
+    background-color: transparent;
+
+    cursor: pointer;
+
+    transition: transform 0.25s ease;
+}*/
+
+#close-note:hover {
+  transform: scale(1.3) rotate(-20deg);
+}
+/*
+#add-note:hover {
+    transform: scale(1.2) rotate(-5deg);
+}*/
+
+#add-note:hover {
+    transform: translateY(-5px) scale(1.08);
+    filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.2));
+}
+
+h1{
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 600;
+    color: var(--dark-green);
+}
+
+h1, h2, h3, button, span, .empty-message, p  {
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 600;
+    color: var(--dark-green);
+}
+
+/**pad**/
+.saved-notes {
+    width: 100%;
+    margin-top: 25px;
+}
+
+.saved-notes h2 {
+    font-family: 'Fredoka', sans-serif;
+    color: #345C3A;
+    font-size: 22px;
+}
+
+#notes-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    max-height: 220px;
+    overflow-y: auto;
+    padding: 8px;
+}
+
+.note-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: #FFF2B3;
+    color: #345C3A;
+
+    padding: 15px;
+    border-radius: 12px;
+
+    cursor: pointer;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.12);
+
+    transition: transform 0.2s ease;
+}
+
+.note-card:hover {
+    transform: translateY(-3px) scale(1.02);
+}
+
+.note-card p {
+    margin: 0;
+    flex: 1;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.delete-note {
+    color: #F7CEDD;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.delete-note:hover {
+    transform: scale(1.1);
+}
+
+.empty-message {
+    text-align: center;
+    color: #547C60;
+    font-style: italic;
+}
+
+.note-card:nth-child(4n + 1) {
+    background-color: #FFF2B3;
+}
+
+.note-card:nth-child(4n + 2) {
+    background-color: #D7EBC0;
+}
+
+.note-card:nth-child(4n + 3) {
+    background-color: #F7CEDD;
+}
+
+.note-card:nth-child(4n + 4) {
+    background-color: #D3E8F5;
+}
+
+/* Scrollbar width */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+/* Scrollbar track */
+::-webkit-scrollbar-track {
+    background: #e4f2d5;
+    border-radius: 10px;
+}
+
+/* Scrollbar thumb */
+::-webkit-scrollbar-thumb {
+    background: #88b86e;
+    border-radius: 10px;
+}
+
+/* Hover effect */
+::-webkit-scrollbar-thumb:hover {
+    background: #62964b;
+}
+
+
+/* Modal background */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(35, 65, 45, 0.45);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.25s ease;
+
+    z-index: 999;
+}
+
+/* Show modal */
+.modal-overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Modal box */
+.delete-modal {
+    width: 280px;
+    padding: 25px 20px;
+
+    background: #fff9df;
+    border: 3px solid #a8c98b;
+    border-radius: 24px;
+
+    text-align: center;
+
+    box-shadow: 0 8px 20px rgba(48, 80, 45, 0.2);
+
+    transform: scale(0.85);
+    transition: 0.25s ease;
+}
+
+.modal-overlay.show .delete-modal {
+    transform: scale(1);
+}
+
+/* Frog emoji */
+.frog-icon {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+/* Modal title */
+.delete-modal h2 {
+    color: #527b45;
+    font-size: 20px;
+    margin: 5px 0 10px;
+}
+
+/* Description */
+.delete-modal p {
+    color: #718466;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+/* Button container */
+.modal-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+/* Shared button styles */
+.modal-buttons button {
+    border: none;
+    border-radius: 12px;
+    padding: 10px 14px;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* Keep button */
+.keep-button {
+    background: #dceccf;
+    color: #527b45;
+}
+
+.keep-button:hover {
+    background: #c8e0b5;
+    transform: translateY(-2px);
+}
+
+/* Delete button */
+.confirm-button {
+    background: #e9a49a;
+    color: #fff;
+}
+
+.confirm-button:hover {
+    background: #dc8c81;
+    transform: translateY(-2px);
+}
+
+/*
+#add-note.clicked {    
+    width: 180px;
+    background-size: contain;
+    background-position: left center;
+    background-repeat: no-repeat;
+    background-image: url('../assets/longfrog.png');
+}
+
+
+#add-note:hover {
+    transform: scale(1.08);
+}*/
+
+#add-note {
+    width: 150px;
+    height: 100px;
+    padding: 0;
+    flex-shrink: 0;
+
+    background-image: url('../assets/frog.png');
+    background-size: 100px 100px;
+    background-position: left center;
+    background-repeat: no-repeat;
+
+    border: none;
+    border-radius: 0;
+    background-color: transparent;
+    cursor: pointer;
+
+    
+}
+
+/* Frog with extended tongue */
+#add-note.clicked {
+    width: 365px;
+    height: 100px;
+
+    background-image: url('../assets/longfrog.png');
+
+    /* Preserve the original image proportions */
+    background-size: auto 100px;
+    background-position: left center;
+    background-repeat: no-repeat;
+}
+
+/* Hover animation */
+#add-note:hover {
+    transform: scale(1.08);
+    filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.2));
+}
+
+.titlebar-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.app-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
